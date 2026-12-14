@@ -410,3 +410,7 @@ ul, ol { padding: 0; list-style: none; }
   .price-plus { font-size: 24px; }
   .price-points { grid-template-columns: 1fr; }
 }
+
+/* 代表メッセージ */
+.profile__message { margin: 28px 0 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--orange); color: var(--navy); font-weight: 500; line-height: 2; }
+.profile__message p + p { margin-top: 0.8em; }
